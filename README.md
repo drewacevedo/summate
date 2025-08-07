@@ -21,19 +21,25 @@ A Python tool that generates unified summaries from multiple markdown and text f
 
 ## Installation
 
-1. Install Python dependencies:
+1. Clone the repository:
+```bash
+git clone https://github.com/drewacevedo/summate.git
+cd summate
+```
+
+2. Install Python dependencies:
 ```bash
 pip install -r requirements.txt
 ```
 
-2. Get an OpenRouter API key from [openrouter.ai](https://openrouter.ai)
+3. Get an OpenRouter API key from [openrouter.ai](https://openrouter.ai)
 
-3. Create a `.env` file with your configuration:
+4. Create a `.env` file with your configuration:
 ```bash
 cp .env.example .env
 ```
 
-4. Edit `.env` with your API key:
+5. Edit `.env` with your API key:
 ```
 OPENROUTER_API_KEY=your_openrouter_api_key_here
 DEFAULT_MODEL=google/gemini-pro-1.5
